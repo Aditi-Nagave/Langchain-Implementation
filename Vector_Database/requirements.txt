@@ -1,0 +1,9 @@
+langchain
+python-dotenv
+ipykernel
+langchain-community
+pypdf
+langchain-text-splitters
+langchain-ollama
+faiss-cpu
+langchain_chroma
